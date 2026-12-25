@@ -1,5 +1,9 @@
 # Portofolio Ahmad Hakim
 
-Portofolio profesional Ahmad Hakim, S.Ak — keuangan, buku, aplikasi, dan konten.
+Pengawas Keuangan Dapur (SPPG/MBG) | Akuntansi | Payroll | Administrasi SDM.
 
-Live: https://ahmadhakim3203.github.io/portofolio-ahmad-hakim/
+Isi portofolio mengikuti CV ATS Ahmad Hakim: ringkasan profesional, keahlian utama, pengalaman kerja, pendidikan, serta sertifikasi dan pelatihan.
+
+Live:
+- https://portofolio-ahmad-hakim.pages.dev/
+- https://ahmadhakim3203.github.io/portofolio-ahmad-hakim/
